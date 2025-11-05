@@ -1,28 +1,39 @@
-BCA Grade Calculator
-A simple, interactive web-based calculator to help BCA students calculate their semester marks, percentage, grade, and CGPA. Built with HTML, CSS, and JavaScript, it supports all 6 semesters, including internal and external marks for each paper.
-Features
-Select any semester (1–6) from a dropdown.
-Enter internal and external marks separately for each paper.
-Calculates total marks and percentage automatically.
-Shows Grade and CGPA (on a 10-point scale).
-Handles special 6th-semester project, seminar, and viva marks.
-Fully client-side, works in any modern browser.
-Live Demo
-Check out the live calculator here:
+A simple, interactive web app to calculate BCA semester marks, percentage, grade, and CGPA. Built with HTML, CSS, and JavaScript.
+
+Features________________________
+
+Select any semester (1–6)
+Enter internal and external marks for each subject
+Calculates Total Marks, Percentage, Grade, and CGPA (10-point scale)
+Supports 6th semester project, seminar, and viva
+Fully client-side, works in any modern browser
+
+
+
+Live Demo______________________________
+
 https://sa50tyam11.github.io/BCA-grade-calculator/
-How to Use
-Select your semester from the dropdown.
-Enter internal marks (0–max) and external marks (0–max) for each subject.
-Click "Calculate Result".
-View total marks, percentage, grade, and CGPA instantly.
-Installation / Local Setup
-Clone the repository:
+
+
+Usage ____________________
+
+Open the website or index.html locally
+Select your semester
+Enter marks in the inputs
+Click "Calculate Result"
+View Total Marks, Percentage, Grade, and CGPA
+
+Installation / Local Setup _____________
+
 git clone https://github.com/<your-username>/bca-grade-calculator.git
-Open the project folder and open index.html in a web browser.
-No backend or server is required — it’s fully client-side.
-Technologies Used
-HTML5 – Structure of the page
-CSS3 – Styling & layout
-JavaScript – Functionality & calculations
+cd bca-grade-calculator
+open index.html
+No backend needed — fully client-side.
+
+
+Technologies ______________
+HTML5
+CSS3
+JavaScript
 License
-This project is open source and free to use.
+Open source, free to use.
