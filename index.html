@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCA One-Semester Grade Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>BCA Semester Result Calculator</h1>
+
+    <label for="semesterSelect">Select Semester:</label>
+    <select id="semesterSelect">
+      <option value="0">1st Semester</option>
+      <option value="1">2nd Semester</option>
+      <option value="2">3rd Semester</option>
+      <option value="3">4th Semester</option>
+      <option value="4">5th Semester</option>
+      <option value="5">6th Semester</option>
+    </select>
+
+    <div id="subjectsContainer"></div>
+    <button id="calculateBtn">Calculate Result</button>
+
+    <div id="resultCard" class="hidden"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
